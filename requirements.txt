@@ -2,7 +2,7 @@ altgraph==0.17.3
 audioplayer==0.6
 certifi==2024.7.4
 charset-normalizer==3.0.1
-idna==3.7
+idna==3.15
 pyinstaller==6.0.0
 pyinstaller-hooks-contrib==2022.15
 PyQt5==5.15.7
